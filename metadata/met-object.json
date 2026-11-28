@@ -1,0 +1,104 @@
+{
+  "objectID": 350203,
+  "isHighlight": false,
+  "accessionNumber": "28.45.5",
+  "accessionYear": "1928",
+  "isPublicDomain": true,
+  "primaryImage": "https://images.metmuseum.org/CRDImages/dp/original/DP-12296-001.jpg",
+  "primaryImageSmall": "https://images.metmuseum.org/CRDImages/dp/web-large/DP-12296-001.jpg",
+  "additionalImages": [],
+  "constituents": [
+    {
+      "constituentID": 81440,
+      "role": "Designer",
+      "name": "Designed by Rosina Helena Fürst",
+      "constituentULAN_URL": "",
+      "constituentWikidata_URL": "",
+      "gender": "Female"
+    }
+  ],
+  "department": "Drawings and Prints",
+  "objectName": "Book",
+  "title": "Das Neüe Modelbuch. . .Erster Theil",
+  "culture": "",
+  "period": "",
+  "dynasty": "",
+  "reign": "",
+  "portfolio": "",
+  "artistRole": "Designer",
+  "artistPrefix": "Designed by",
+  "artistDisplayName": "Rosina Helena Fürst",
+  "artistDisplayBio": "German, 1642–1709",
+  "artistSuffix": "",
+  "artistAlphaSort": "Fürst, Rosina Helena",
+  "artistNationality": "German",
+  "artistBeginDate": "1642",
+  "artistEndDate": "1709",
+  "artistGender": "Female",
+  "artistWikidata_URL": "",
+  "artistULAN_URL": "",
+  "objectDate": "ca. 1660",
+  "objectBeginDate": 1655,
+  "objectEndDate": 1665,
+  "medium": "Etching and woodcut",
+  "dimensions": "6 3/16 x 7 11/16 x 9/16 in. (15.7 x 19.5 x 1.5 cm)",
+  "measurements": [
+    {
+      "elementName": "Other",
+      "elementDescription": null,
+      "elementMeasurements": {
+        "Depth": 1.5,
+        "Height": 15.7,
+        "Width": 19.5
+      }
+    }
+  ],
+  "creditLine": "Harris Brisbane Dick Fund, 1928",
+  "geographyType": "Published in",
+  "city": "Nurenberg",
+  "state": "",
+  "county": "",
+  "country": "Germany",
+  "region": "",
+  "subregion": "",
+  "locale": "",
+  "locus": "",
+  "excavation": "",
+  "river": "",
+  "classification": "Books",
+  "rightsAndReproduction": "",
+  "linkResource": "",
+  "metadataDate": "2025-09-27T04:50:39.59Z",
+  "repository": "Metropolitan Museum of Art, New York, NY",
+  "objectURL": "https://www.metmuseum.org/art/collection/search/350203",
+  "tags": [
+    {
+      "term": "Men",
+      "AAT_URL": "http://vocab.getty.edu/page/aat/300025928",
+      "Wikidata_URL": "https://www.wikidata.org/wiki/Q8441"
+    },
+    {
+      "term": "Women",
+      "AAT_URL": "http://vocab.getty.edu/page/aat/300025943",
+      "Wikidata_URL": "https://www.wikidata.org/wiki/Q467"
+    },
+    {
+      "term": "Mythical Creatures",
+      "AAT_URL": "http://vocab.getty.edu/page/aat/300375725",
+      "Wikidata_URL": "https://www.wikidata.org/wiki/Q2239243"
+    },
+    {
+      "term": "Dogs",
+      "AAT_URL": "http://vocab.getty.edu/page/aat/300265714",
+      "Wikidata_URL": "https://www.wikidata.org/wiki/Q144"
+    },
+    {
+      "term": "Working",
+      "AAT_URL": "http://vocab.getty.edu/page/aat/300412186",
+      "Wikidata_URL": "https://www.wikidata.org/wiki/Q6958747"
+    }
+  ],
+  "objectWikidata_URL": "",
+  "isTimelineWork": false,
+  "GalleryNumber": ""
+}

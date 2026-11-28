@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "dataset": "sjonabok-data-fuerst1660",
+  "source_url": "https://www.metmuseum.org/art/collection/search/350203",
+  "assembled_on": "2026-11-28",
+  "object": {
+    "title": "Das Neüe Modelbuch. . .Erster Theil",
+    "accessionNumber": "28.45.5",
+    "objectDate": "ca. 1660",
+    "medium": "Etching and woodcut",
+    "dimensions": "6 3/16 x 7 11/16 x 9/16 in. (15.7 x 19.5 x 1.5 cm)",
+    "creditLine": "Harris Brisbane Dick Fund, 1928",
+    "repository": "Metropolitan Museum of Art, New York, NY",
+    "constituents": [
+      {
+        "constituentID": 81440,
+        "role": "Designer",
+        "name": "Designed by Rosina Helena Fürst",
+        "constituentULAN_URL": "",
+        "constituentWikidata_URL": "",
+        "gender": "Female"
+      }
+    ],
+    "isPublicDomain": true
+  },
+  "overview": {
+    "catalogue_note": "counted cross-stitch patterns of the later 17th century, closest in time to the Icelandic manuscripts; outlines solid and fillings hatched (a second colour), some plates drawn on a 45-degree net"
+  },
+  "provenance": [],
+  "exhibition_history": [],
+  "catalogue_raisonne": [
+    {
+      "entry_as_listed": "Lotz 59a, Jessen 899 a, Bocher 21, Guilmard 411.106(?), Druqulin 20.356.",
+      "source_url": "https://www.metmuseum.org/art/collection/search/350203"
+    }
+  ],
+  "references": [],
+  "linked_records": [
+    {
+      "url": "https://www.metmuseum.org/art/collection/search/350203",
+      "role": "Museum object record",
+      "object_id": 350203
+    },
+    {
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/350203",
+      "role": "Museum object API"
+    },
+    {
+      "url": "https://archive.org/details/modelbucht1400frst",
+      "role": "Clark Art Institute scan used for the dataset. The Met object is a separate copy."
+    }
+  ],
+  "access_notes": [],
+  "dataset_catalogue": {
+    "code": "fuerst1660",
+    "title": "Das Neue Modelbuch, parts I–IV",
+    "author": "Rosina Helena Fürst (1642–1709)",
+    "publisher": "Paulus Fürst",
+    "place": "Nuremberg",
+    "country": "Germany",
+    "year": "1660",
+    "year_note": "ca. 1660; parts II–IV to 1689",
+    "kind": "printed pattern book (etching, woodcut)",
+    "holder": "The Metropolitan Museum of Art",
+    "holder_place": "New York",
+    "accession": "28.45.5",
+    "record_url": "https://www.metmuseum.org/art/collection/search/350203",
+    "rights": "Public Domain",
+    "rights_source": "The Met Open Access: Public Domain (CC0); full 4-part copy (Clark Art Institute) on archive.org modelbucht1400frst, no rights statement",
+    "images": "",
+    "chart_plates": "",
+    "notes": "counted cross-stitch patterns of the later 17th century, closest in time to the Icelandic manuscripts; outlines solid and fillings hatched (a second colour), some plates drawn on a 45-degree net",
+    "lat": "49.4539",
+    "lon": "11.0775",
+    "status": "partly digitised (189 charts)",
+    "first_edition": "1660",
+    "copied_from": "",
+    "copied_note": ""
+  },
+  "section_status": {
+    "provenance": "not_available_in_consulted_records",
+    "exhibition_history": "not_available_in_consulted_records",
+    "catalogue_raisonne": "recorded",
+    "references": "not_available_in_consulted_records"
+  }
+}
