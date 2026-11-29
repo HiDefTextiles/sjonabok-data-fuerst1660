@@ -34,7 +34,22 @@
       "source_url": "https://www.metmuseum.org/art/collection/search/350203"
     }
   ],
-  "references": [],
+  "references": [
+    {
+      "title": "Rosina Helena Fürst: Into a New Era",
+      "url": "https://archive.org/details/Furst1666",
+      "year": 2017,
+      "role": "secondary chart reference",
+      "scope": "Re-charts designs from all four parts and cites the Clark Art Institute copy used in this dataset in its bibliography."
+    },
+    {
+      "title": "Early Modern Embroidery and Lace Pattern Books: 2017 Index",
+      "url": "https://archive.org/details/Hough2017EarlyModernCEPR",
+      "year": 2017,
+      "role": "bibliographic index",
+      "scope": "Bibliographic index for identifying editions and scan witnesses."
+    }
+  ],
   "linked_records": [
     {
       "url": "https://www.metmuseum.org/art/collection/search/350203",
