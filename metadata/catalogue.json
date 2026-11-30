@@ -40,7 +40,8 @@
       "url": "https://archive.org/details/Furst1666",
       "year": 2017,
       "role": "secondary chart reference",
-      "scope": "Re-charts designs from all four parts and cites the Clark Art Institute copy used in this dataset in its bibliography."
+      "scope": "2017 reconstruction of all four parts. The plate index links its thumbnail references to the Clark scan, with visual review status.",
+      "source_type": "Chart reconstruction"
     },
     {
       "title": "Early Modern Embroidery and Lace Pattern Books: 2017 Index",
@@ -48,6 +49,13 @@
       "year": 2017,
       "role": "bibliographic index",
       "scope": "Bibliographic index for identifying editions and scan witnesses."
+    },
+    {
+      "title": "Fürst: Into a New Era, addendum",
+      "url": "https://archive.org/details/FurstAddenda",
+      "year": 2017,
+      "source_type": "Chart reconstruction",
+      "scope": "Part III, plate 1, reconstructed from a BnF copy. This plate is missing from the bound Clark scan."
     }
   ],
   "linked_records": [

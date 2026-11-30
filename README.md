@@ -2,10 +2,28 @@
 
 First draft containing 189 digitised grids. The edition is partly digitised.
 
-Source record and rights: [The Metropolitan Museum of Art](https://www.metmuseum.org/art/collection/search/350203). The upstream catalogue lists the source as Public Domain. The CSV files preserve the available provenance and review notes.
+Historical comparison record and rights: [The Metropolitan Museum of Art](https://www.metmuseum.org/art/collection/search/350203). The upstream catalogue lists the source as Public Domain. The CSV files preserve the available provenance and review notes.
 
 Extracted from [Sjonabok at 95e1da9a465e](https://github.com/HiDefTextiles/Sjonabok/tree/95e1da9a465e922baab56e9cf1b975b8845d2edd). To generate gallery data, run `make gallery-data BOOKS_DIR=/path/to/sjonabok-data-fuerst1660/patterns/books` from the Sjonabok checkout.
 
 [Browse the motif gallery](https://hideftextiles.github.io/sjonabok-data-fuerst1660/).
 
 [Browse catalogue metadata and references](metadata/README.md).
+
+## CEPR reconstruction index
+
+The [CEPR plate index](books/cepr-plate-index.csv) covers 177 references
+from the thumbnail index and Part III, plate 1 from the addendum. It links
+the thematic chart pages, records explicit verso references and lists
+Clark scan leaves and draft grid candidates. Leaf candidates from
+sequence still need visual confirmation. The existing grid ledger’s
+numeric plate column supplies the scan sequence number for draft grid
+candidates. It differs from the CEPR plate number.
+
+All four parts are represented in the [bound Clark scan](https://archive.org/details/modelbucht1400frst),
+which supplied the draft grids. The Met record documents a separate
+witness. The bound Clark copy lacks Part III, plate 1. The
+[CEPR addendum](https://archive.org/details/FurstAddenda) supplies a
+reconstruction from a [BnF witness](https://catalogue.bnf.fr/ark:/12148/cb352849951).
+CEPR’s chart legends and bibliography differ in their first two part
+titles. The CSV keeps the numbers printed beside the charts and thumbnails.
