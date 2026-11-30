@@ -32,3 +32,8 @@ The gallery has 24 first-pass side-by-side comparisons across 23 source-plate re
 Each uses an aligned excerpt from the CEPR chart. The original card shows
 where that excerpt fits in the larger grid. The comparison ledger records
 the page, crop, transformation and cell agreement.
+
+The index also lists high-scoring grid candidates for review. The score
+is a normalized correlation for a local excerpt, with rotations and
+polarity considered. A repeated ornament can score highly on a different
+plate, so the proposed candidates still need a plate check.
