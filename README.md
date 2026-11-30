@@ -1,6 +1,6 @@
 # Das Neue Modelbuch, parts I–IV (1660)
 
-First draft containing 189 digitised grids. The edition is partly digitised.
+First draft containing 178 gallery grids. The edition is partly digitised.
 
 Historical comparison record and rights: [The Metropolitan Museum of Art](https://www.metmuseum.org/art/collection/search/350203). The upstream catalogue lists the source as Public Domain. The CSV files preserve the available provenance and review notes.
 
@@ -41,3 +41,10 @@ plate, so the proposed candidates still need a plate check.
 CEPR T1 plates 2 and 3 were visually located in a second Clark copy
 (`modelbuchtei1200frst`), on scan leaves n12 and n14. The plate index
 records these links under the alternate witness.
+
+The [segmentation review](books/segmentation-review.csv) records the four
+combined readings split at printed dividers and the excluded extraction
+fragments. The parent readings and fragments are in `patterns/archived-drafts`.
+The n416 fragments come from one floral plate and need a new grid fit.
+Comparison previews show the aligned scan excerpt. Gallery TXT downloads
+preserve the full grid for each displayed chart.
