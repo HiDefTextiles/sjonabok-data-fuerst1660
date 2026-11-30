@@ -28,7 +28,7 @@ reconstruction from a [BnF witness](https://catalogue.bnf.fr/ark:/12148/cb352849
 CEPR’s chart legends and bibliography differ in their first two part
 titles. The CSV keeps the numbers printed beside the charts and thumbnails.
 
-The gallery has 109 side-by-side comparisons across 107 source-plate references.
+The gallery has 113 side-by-side comparisons across 110 source-plate references.
 Each uses an aligned excerpt from the CEPR chart. The original card shows
 where that excerpt fits in the larger grid. The comparison ledger records
 the page, crop, transformation and cell agreement.
