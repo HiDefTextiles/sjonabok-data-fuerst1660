@@ -37,3 +37,7 @@ The index also lists high-scoring grid candidates for review. The score
 is a normalized correlation for a local excerpt, with rotations and
 polarity considered. A repeated ornament can score highly on a different
 plate, so the proposed candidates still need a plate check.
+
+CEPR T1 plates 2 and 3 were visually located in a second Clark copy
+(`modelbuchtei1200frst`), on scan leaves n12 and n14. The plate index
+records these links under the alternate witness.
