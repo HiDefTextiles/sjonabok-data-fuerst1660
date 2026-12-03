@@ -48,3 +48,14 @@ fragments. The parent readings and fragments are in `patterns/archived-drafts`.
 The n416 fragments come from one floral plate and need a new grid fit.
 Comparison previews show the aligned scan excerpt. Gallery TXT downloads
 preserve the full grid for each displayed chart.
+
+## Licence
+
+The grids, previews and metadata in this repository are released under the
+[Creative Commons Attribution 4.0 International licence (CC BY 4.0)](LICENSE).
+Credit: *Helga Ingimundardóttir, Háskóli Íslands (HiDef Textiles)*, and name the
+source shown above.
+
+The source manuscript or book is in the public domain. Photographs and scans of it
+are not covered by this licence: they keep the terms of the institution that holds
+them, as stated above.
